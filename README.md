@@ -1,3 +1,6 @@
+## DEPLOYMENT LINK
+https://fabulouscoder.github.io/web-dev-class-project
+
 # 🚀 Digital Agency Landing Page
 
 A fully responsive **multi-page website template** built with **vanilla HTML, CSS, and JavaScript**.
